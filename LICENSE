@@ -1,0 +1,20 @@
+TM-T88 WiFi dongle
+Copyright (c) 2026 om-hb
+
+This repository is licensed in three parts. The full license texts are in
+the LICENSES/ folder.
+
+  hardware/   KiCad project, Gerbers, fabrication files and the 3D-printable
+              case (OpenSCAD source, STLs, slicer project)
+              CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+              (CERN-OHL-S-2.0), see LICENSES/CERN-OHL-S-2.0.txt
+
+  esphome/    ESPHome configuration
+              MIT License, see LICENSES/MIT.txt
+
+  README.md,  documentation and photos
+  docs/       Creative Commons Attribution-ShareAlike 4.0 International
+              (CC BY-SA 4.0), see LICENSES/CC-BY-SA-4.0.txt
+
+Source location for CERN-OHL-S-2.0 purposes:
+https://github.com/om-hb/tm-t88-wifi-dongle

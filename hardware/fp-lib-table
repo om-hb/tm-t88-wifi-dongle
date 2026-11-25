@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PosDongle")(type "KiCad")(uri "${KIPRJMOD}/PosDongle.pretty")(options "")(descr "Project footprints"))
+)

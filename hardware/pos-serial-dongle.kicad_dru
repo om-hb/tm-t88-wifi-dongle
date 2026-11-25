@@ -1,0 +1,23 @@
+(version 1)
+
+# J3 (2-pin power input) sits under the RJ12 on purpose: fit either J2 or J3, never both.
+(rule "J3 under RJ12"
+	(constraint courtyard_clearance)
+	(condition "A.Reference == 'J2' && B.Reference == 'J3'")
+	(severity ignore))
+
+# The DB25 flange silkscreen overhangs the board edge by design (the connector does too).
+(rule "DB25 flange silkscreen"
+	(constraint silk_clearance)
+	(condition "A.memberOfFootprint('J1')")
+	(severity ignore))
+(rule "DB25 flange silkscreen edge"
+	(constraint edge_clearance)
+	(condition "A.memberOfFootprint('J1') && A.Layer == 'F.SilkS'")
+	(severity ignore))
+
+# The copper logo sits under the ESP32 module; its decorative vias are harmless there.
+(rule "Logo under ESP"
+	(constraint courtyard_clearance)
+	(condition "A.Reference == 'U2' && B.Reference == 'LOGO*'")
+	(severity ignore))
