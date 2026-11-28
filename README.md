@@ -12,7 +12,7 @@ A small box that plugs into the DB25 serial port of an Epson TM-T88V receipt pri
 > **Disclaimer:** I'm a hobbyist, not an electronics engineer, and honestly I'm mostly figuring this out as I go. The dongle has been running on my printer without problems for a while, but I can't guarantee that it's safe or that it won't damage your printer, your ESP or anything else. Epson says that connecting anything other than a cash drawer to the drawer port voids the warranty. You build and use this entirely at your own risk, and I accept no liability for any damage. See also the warranty disclaimers in the [licenses](LICENSE).
 
 > [!NOTE]
-> As you might have guessed, this README and the guides were written by Claude Code, from the notes I took while building the dongle. I figured that's better than no documentation at all, which is what I'd have had time for otherwise. I've read through everything, but there may still be mistakes. If you find one, I'd be happy about a short note, for example as an [issue](https://github.com/om-hb/tm-t88-wifi-dongle/issues).
+> The design itself (PCB and case) was made with the help of Claude Code. And as you might have guessed, this README and the guides were written by Claude Code, from the notes I took while building the dongle. I figured that's better than no documentation at all, which is what I'd have had time for otherwise. I've built and tested the dongle and read through everything, but there may still be mistakes. If you find one, I'd be happy about a short note, for example as an [issue](https://github.com/om-hb/tm-t88-wifi-dongle/issues).
 
 ---
 
