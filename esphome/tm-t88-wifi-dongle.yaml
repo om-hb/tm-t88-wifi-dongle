@@ -7,7 +7,7 @@
 #   printer_api_key           32-byte base64 key (ESPHome generates one for new devices)
 #   printer_ap_password       password for the fallback hotspot
 #
-# The baud rate must match the printer's memory switch setting (build guide, step 8).
+# The baud rate must match the printer's memory switch setting (build guide, step 7).
 
 esphome:
   name: epson-receipt-printer
@@ -44,7 +44,7 @@ uart:
   id: printer_uart
   tx_pin: GPIO1
   rx_pin: GPIO3
-  baud_rate: 115200                # must match the printer, see step 8
+  baud_rate: 115200                # must match the printer, see step 7
   data_bits: 8
   parity: NONE
   stop_bits: 1
